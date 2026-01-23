@@ -9,10 +9,10 @@ model = torch.hub.load('ultralytics/yolov5', 'yolov5s', pretrained=True)
 tracker = DeepSort(max_age=30, n_init=3, nms_max_overlap=1.0)
 
 # Capture video (0 = webcam, or replace with "video.mp4")
-cap = cv2.VideoCapture(0)
+c = cv2.VideoCapture(0)
 
 while True:
-    ret, frame = cap.read()
+    ret, frame = c.read()
     if not ret:
         break
 
@@ -45,5 +45,5 @@ while True:
     if cv2.waitKey(1) & 0xFF == ord('q'):
         break
 
-cap.release()
+c.release()
 cv2.destroyAllWindows()
