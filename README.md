@@ -1,0 +1,1 @@
+This project implements real-time object detection and tracking using YOLO for detection and Deep SORT for tracking. It enables identifying multiple objects in video streams and maintaining their identities across frames. The codebase is modular, easy to extend, and suitable for applications like surveillance, traffic monitoring, and activity analysis.
